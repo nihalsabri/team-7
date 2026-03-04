@@ -1,0 +1,9 @@
+ python script_CLI.py --help
+
+ python script_CLI.py top_10
+
+ python script_CLI.py avg_per_year
+
+ python script_CLI.py compare_duration
+
+ python script_CLI.py all

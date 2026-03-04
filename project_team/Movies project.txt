@@ -1,0 +1,39 @@
+
+Movie Ratings & Reviews Analyzer
+
+Project Summary
+------------------
+Find a dataset of movies with fields such as:
+- Titles, release years, genres, and duration
+- User ratings (numeric)
+- User reviews (textual)
+- Optional: Cast, director, platform
+
+- clean the data, perform various analyses, and extract insights using Python and pandas.
+
+
+Sample Dataset Structure (CSV)
+---------------------------------
+| movie_id | title           | genre         | rating | review                                | year | duration | director         |
+|----------|------------------|---------------|--------|----------------------------------------|------|----------|------------------|
+| 1        | Inception        | Sci-Fi        | 9.0    | "Mind-blowing, amazing plot!"          | 2010 | 148      | Christopher Nolan|
+| 2        | Titanic          | Romance       | 8.5    | "Emotional and visually stunning"      | 1997 | 195      | James Cameron     |
+| 3        | The Matrix       | Action,Sci-Fi | 8.7    | "Revolutionary for its time"           | 1999 | 136      | Wachowski         |
+| 4        | The Room         | Drama         | 3.1    | "So bad it's good"                     | 2003 | 99       | Tommy Wiseau      |
+
+Exercises:
+1. Top 10 highest-rated movies
+2. Count of movies per genre
+3. Filter movies released before 2000
+4. Movies with rating above average
+5. Director with highest average rating
+6. Count reviews > 100 characters
+7. Avg rating per year (group by year)
+8. Count movies for each individual genre (split multiple genres)
+
+Bouns:
+9. Compare average rating of long vs. short movies (>120 mins)
+10. Top-rated movie per genre
+
+
+- Build a CLI or Jupyter UI to filter and display results
